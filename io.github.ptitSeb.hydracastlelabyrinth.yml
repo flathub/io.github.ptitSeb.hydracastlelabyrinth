@@ -28,7 +28,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ptitSeb/hydracastlelabyrinth.git
-        commit: 229369c222f8604530f5e06f795b4505ef21d439
+        tag: v0.1.0
+        commit: 28dd246e765962de7d4df6aa1ee618e45a9a367d
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
